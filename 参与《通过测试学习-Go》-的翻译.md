@@ -13,3 +13,5 @@
 欢迎大家参与校对！
 
 翻译完成后，更新 zh-CN 下的 SUMMARY.md 对应的目录。
+
+为了避免重复翻译，认领翻译时，提一个 issue，说明翻译哪个章节即可。在 https://github.com/studygolang/learn-go-with-tests/blob/master/zh-CN/SUMMARY.md 可以查看哪些还未翻译。
