@@ -27,6 +27,13 @@
 
 欢迎大家参与校对！
 
+校对可从以下几方面入手：
+
+* [ ] 译文与原文相比是否有缺失，错误，是否偏离原义
+* [ ] 译文语句是否通顺，与上下文的关联性
+* [ ] 译文标点符号使用是否符合[中文文案排版指北](https://github.com/studygolang/GCTT/blob/master/chinese-copywriting-guidlines.md)
+* [ ] commit 及 PR 是否符合 PR 流程
+
 ## PR 流程
 
 翻译完成后请在本地先进行检查，首先完成一次自我检查。
