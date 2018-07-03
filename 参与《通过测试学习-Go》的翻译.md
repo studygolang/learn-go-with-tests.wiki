@@ -1,5 +1,3 @@
-# 参与《通过测试学习 Go》的翻译
-
 ## 翻译进度
 
 * 查看 [zh-CN/schedule.md](https://github.com/studygolang/learn-go-with-tests/blob/master/zh-CN/schedule.md) 了解哪些章节还未翻译。
