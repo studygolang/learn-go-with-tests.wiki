@@ -4,8 +4,8 @@
 ---
 
 作者：[Chris James](https://dev.to/quii)
-译者：[译者 ID](https://github.com/ 译者 ID)
-校对：[校对 ID](https://github.com/ 校对 ID)、可以多个
+译者：[译者 ID](https://github.com/译者ID)
+校对：[校对 ID](https://github.com/校对ID)、可以多个
 
 本文由 [GCTT](https://github.com/studygolang/GCTT) 原创编译，[Go 中文网](https://studygolang.com/) 荣誉推出
 ```
